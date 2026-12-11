@@ -43,17 +43,17 @@
 
 ## Acceptance Criteria
 
-- [ ] Lookup page displays a text input and "Look Up" button
-- [ ] Entering a valid UUID that matches a purchase displays full purchase details
-- [ ] Ticket name, transit mode, ticket type, quantity, and total price are shown
-- [ ] Last 4 digits of the credit card are displayed
-- [ ] Purchase date and time are displayed
-- [ ] Confirmation code is prominently displayed in the result
-- [ ] Entering a valid UUID with no matching purchase shows "No purchase found for this confirmation code"
-- [ ] Entering an invalid UUID format shows "Please enter a valid confirmation code"
-- [ ] Input field retains its value after an error so the user can correct and retry
-- [ ] "Buy Another Ticket" button navigates back to the browse page (UC-001)
-- [ ] Layout is responsive and usable on mobile screens
+- [x] Lookup page displays a text input and "Look Up" button
+- [x] Entering a valid UUID that matches a purchase displays full purchase details
+- [x] Ticket name, transit mode, ticket type, quantity, and total price are shown
+- [x] Last 4 digits of the credit card are displayed
+- [x] Purchase date and time are displayed
+- [x] Confirmation code is prominently displayed in the result
+- [x] Entering a valid UUID with no matching purchase shows "No purchase found for this confirmation code"
+- [x] Entering an invalid UUID format shows "Please enter a valid confirmation code"
+- [x] Input field retains its value after an error so the user can correct and retry
+- [x] "Buy Another Ticket" button navigates back to the browse page (UC-001)
+- [x] Layout is responsive and usable on mobile screens
 
 ---
 
